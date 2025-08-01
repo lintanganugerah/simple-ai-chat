@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Chat</title>
+  <link href="/css/output.css" rel="stylesheet" />
+  <script src="/js/axios.min.js"></script>
+  <script src="/js/marked.min.js"></script>
+</head>
+
+<body class="bg-gray-900 text-white h-screen flex flex-col font-sans">
+
+  <!-- Chat container -->
+  <div id="chat-container" class="flex-1 overflow-y-auto px-4 py-6 space-y-6 relative">
+
+    <!-- Default welcome message -->
+    <div id="welcome-message" class="absolute inset-0 flex items-center justify-center text-center px-4">
+      <div class="max-w-xl">
+        <h1 class="text-2xl md:text-3xl font-semibold text-white mb-4">Selamat datang di Simple AI Chat</h1>
+        <p class="text-gray-400 text-sm md:text-base">
+          Ketikkan pertanyaan atau teks Anda di bawah untuk memulai percakapan. Saya siap membantu Anda menjelajahi
+          informasi, menyusun teks, atau sekadar ngobrol santai.
+        </p>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Input Box (Centered) -->
+  <form id="chat-form" class="w-full flex justify-center py-4">
+    <div class="w-full max-w-2xl flex items-center gap-3 bg-gray-800 p-3 rounded-xl shadow">
+      <input type="text" id="message" name="message" placeholder="Ketik pesan..."
+        class="flex-1 bg-gray-700 text-white border-none p-3 rounded-lg focus:outline-none focus:ring-2 focus:ring-green-500"
+        autocomplete="off" required />
+      <button type="submit"
+        class="bg-green-500 p-2 rounded-full hover:bg-green-400 transition flex items-center justify-center"
+        title="Kirim">
+        <img src="/assets/send.png" width="20" height="20" />
+      </button>
+    </div>
+  </form>
+
+
+  <script src="/js/script.js"></script>
+</body>
+
+</html>
